@@ -6,12 +6,15 @@ import java.time.*
 
 `localDate`  
 * 날짜 정보  
+* 메서드 (추가 예정)
 
 `localTime`
 * 시간 정보
+* 메서드 (추가 예정)
 
 `localDateTime`
 * 날짜+시간 정보
+* 메서드 (추가 예정)
 
 **참고**  
 https://java119.tistory.com/52  
